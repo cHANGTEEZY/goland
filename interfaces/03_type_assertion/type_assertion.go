@@ -1,19 +1,23 @@
 package main
 
-// Implement the getExpenseReport function.
-
-// If the expense is an email, return the email's toAddress and the cost of the email.
-
-// If the expense is an sms, return the sms's toPhoneNumber and its cost.
-
-// If the expense has any other underlying type, return an empty string and 0.0 for the cost.
 
 func getExpenseReport(e expense) (string, float64) {
+	message, ok := e.(email)
+
+	if ok {
+		return message.toAddress, message.cost()
+	}
+
+	sms, ok := e.(sms)
+
+	if ok {
+		return sms.toPhoneNumber, sms.cost()
+	}
 
 	return "", 0.0
 }
 
-// don't touch below this line
+
 
 type expense interface {
 	cost() float64
