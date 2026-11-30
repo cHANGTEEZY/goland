@@ -62,7 +62,8 @@ goland
     ├── 01_message_interface
     ├── 02_multiple_interface
     ├── 03_type_assertion
-    └── 04_type_switches
+    ├── 04_type_switches
+    └── 05_formatter        Format messages through a single interface method
 ```
 
 `go-foundation` keeps several `main` functions in one folder (`balance.go`, `profit-calculator.go`, `test.go`). Run those by file name. The numbered `struct` and `interfaces` folders are separate packages, and most of them ship with `_test.go` files.
@@ -115,5 +116,6 @@ go test -v ./interfaces/04_type_switches
 2. `pointer` — what changes when a function receives a pointer.
 3. `struct`, then `01` through `08` — types, embedding, methods, then an interface on employees.
 4. `interfaces/01` through `04` — one interface, several implementations, then assertions and switches.
+5. `interfaces/05_formatter` — implement one method on several types and let a shared helper call it.
 
 Work through a folder, run its tests, then move to the next number. Later lessons assume the earlier ones.
