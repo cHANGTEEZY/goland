@@ -30,7 +30,7 @@ The examples cover four kinds of work:
 - **CLI programs** that read input, calculate a result, and write a text file (`go-foundation`).
 - **Struct lessons** that build types, nest and embed them, and attach methods.
 - **Interface lessons** that pass behavior through an interface, then recover the concrete type.
-- **Error lessons** that return an error from a helper, check it before using the result, and format a clear message.
+- **Error lessons** that return an error from a helper, check it before using the result, format a clear message, and define a custom type that satisfies `error`.
 
 ## Topics
 
@@ -42,7 +42,7 @@ The examples cover four kinds of work:
 | Memory layout | How field order and types sit next to each other in a struct |
 | Interfaces | A single method set implemented by more than one type |
 | Type checks | Type assertions and type switches when the concrete type matters |
-| Errors | Returning an error alongside a value, and handling it before continuing |
+| Errors | Returning an error alongside a value, handling it before continuing, and implementing the `error` interface |
 
 ## Requirements
 
@@ -96,5 +96,6 @@ go test -v ./interfaces/04_type_switches
 5. `interfaces/05_formatter` and `interfaces/06_interface` — implement one method on several types and let a shared helper call it.
 6. `errors/01_error_interface` — return an error with the value and bail out early when it is not `nil`.
 7. `errors/02_string_formatting` — build an error description with `fmt.Sprintf` and a format verb per value.
+8. `errors/03_custom_error` — give a struct an `Error()` method so it can be returned as an `error`.
 
 Work through a folder, run its tests, then move to the next number. Later lessons assume the earlier ones.
