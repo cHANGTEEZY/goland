@@ -30,6 +30,7 @@ The examples cover four kinds of work:
 - **CLI programs** that read input, calculate a result, and write a text file (`go-foundation`).
 - **Struct lessons** that build types, nest and embed them, and attach methods.
 - **Interface lessons** that pass behavior through an interface, then recover the concrete type.
+- **Loop lessons** that accumulate a running total over a `for` loop.
 - **Error lessons** that return an error from a helper, check it before using the result, format a clear message, define a custom type that satisfies `error`, create simple errors with the `errors` package, and validate input with them.
 
 ## Topics
@@ -42,6 +43,7 @@ The examples cover four kinds of work:
 | Memory layout | How field order and types sit next to each other in a struct |
 | Interfaces | A single method set implemented by more than one type |
 | Type checks | Type assertions and type switches when the concrete type matters |
+| Loops | Accumulating a total across a `for` loop with a per-iteration cost |
 | Errors | Returning an error alongside a value, handling it before continuing, implementing the `error` interface, creating errors with `errors.New`, and validating input |
 
 ## Requirements
@@ -79,6 +81,7 @@ Numbered lessons are easiest to explore through their tests (next section). A fe
 go test ./struct/...
 go test ./interfaces/...
 go test ./errors/...
+go test ./loop/...
 ```
 
 Run one package with verbose output:
@@ -99,5 +102,6 @@ go test -v ./interfaces/04_type_switches
 8. `errors/03_custom_error` — give a struct an `Error()` method so it can be returned as an `error`.
 9. `errors/04_error_package` — create a simple error with `errors.New` and return it when the inputs are invalid.
 10. `errors/05_error_input` — validate input against a set of rules and return a specific error for each violation.
+11. `loop` — add a per-iteration cost to a running total inside a `for` loop.
 
 Work through a folder, run its tests, then move to the next number. Later lessons assume the earlier ones.
