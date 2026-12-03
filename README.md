@@ -30,7 +30,7 @@ The examples cover four kinds of work:
 - **CLI programs** that read input, calculate a result, and write a text file (`go-foundation`).
 - **Struct lessons** that build types, nest and embed them, and attach methods.
 - **Interface lessons** that pass behavior through an interface, then recover the concrete type.
-- **Loop lessons** that accumulate a running total over a `for` loop.
+- **Loop lessons** that walk a `for` loop through costs, conditions, `continue`, and `break`.
 - **Error lessons** that return an error from a helper, check it before using the result, format a clear message, define a custom type that satisfies `error`, create simple errors with the `errors` package, and validate input with them.
 
 ## Topics
@@ -43,7 +43,7 @@ The examples cover four kinds of work:
 | Memory layout | How field order and types sit next to each other in a struct |
 | Interfaces | A single method set implemented by more than one type |
 | Type checks | Type assertions and type switches when the concrete type matters |
-| Loops | Accumulating a total across a `for` loop with a per-iteration cost |
+| Loops | Accumulating totals, condition-only loops, `continue` and `break`, and loop-driven counting |
 | Errors | Returning an error alongside a value, handling it before continuing, implementing the `error` interface, creating errors with `errors.New`, and validating input |
 
 ## Requirements
@@ -102,6 +102,11 @@ go test -v ./interfaces/04_type_switches
 8. `errors/03_custom_error` — give a struct an `Error()` method so it can be returned as an `error`.
 9. `errors/04_error_package` — create a simple error with `errors.New` and return it when the inputs are invalid.
 10. `errors/05_error_input` — validate input against a set of rules and return a specific error for each violation.
-11. `loop` — add a per-iteration cost to a running total inside a `for` loop.
+11. `loop/01_for_loop` — add a per-iteration cost to a running total inside a `for` loop.
+12. `loop/02_omitting_loop` — omit the init and post statements and stop when a cost crosses a threshold.
+13. `loop/03_while_loop` — use a condition-only `for` loop as a `while` loop.
+14. `loop/04_fizzbuzz` — replace multiples of three and five with `fizz`, `buzz`, and `fizzbuzz`.
+15. `loop/05_prime_numbers` — print primes with `continue` and `break` in nested loops.
+16. `loop/06_count_connections` — sum loop iterations to count connections in a network.
 
 Work through a folder, run its tests, then move to the next number. Later lessons assume the earlier ones.
