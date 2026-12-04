@@ -9,10 +9,10 @@ const (
 
 func getMessageWithRetriesForPlan(plan string, messages [3]string) ([]string, error) {
 	switch plan {
-	case planFree:
-		return messages[:2], nil
-	case planPro:
+	case "pro":
 		return messages[:], nil
+	case "free":
+		return messages[0:2], nil
 	default:
 		return nil, errors.New("unsupported plan")
 	}
