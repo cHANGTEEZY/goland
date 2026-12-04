@@ -7,7 +7,7 @@
 <h1 align="center">goland</h1>
 
 <p align="center">
-  A hands-on Go workspace for structs, methods, pointers, interfaces, errors, and small command-line programs.
+  A hands-on Go workspace for structs, methods, pointers, interfaces, arrays, slices, errors, and small command-line programs.
 </p>
 
 ---
@@ -21,12 +21,13 @@
 - [Tests](#tests)
 - [Suggested order](#suggested-order)
 - [Daily challenges](#daily-challenges)
+- [Arrays and slices](#arrays-and-slices)
 
 ## What this is
 
-Each folder is a short, self-contained exercise. Most files are `package main`, so you run or test them on their own instead of starting one application. `go-foundation` keeps several `main` functions in one folder, so run those by file name; the numbered `struct`, `interfaces`, and `errors` folders are separate packages, and most of them ship with `_test.go` files.
+Each folder is a short, self-contained exercise. Most files are `package main`, so you run or test them on their own instead of starting one application. `go-foundation` keeps several `main` functions in one folder, so run those by file name; the numbered `struct`, `interfaces`, `errors`, `loop`, and `slices` folders are separate packages, and most of them ship with `_test.go` files.
 
-The examples cover four kinds of work:
+The examples cover several kinds of work:
 
 - **CLI programs** that read input, calculate a result, and write a text file (`go-foundation`).
 - **Struct lessons** that build types, nest and embed them, and attach methods.
@@ -34,6 +35,7 @@ The examples cover four kinds of work:
 - **Loop lessons** that walk a `for` loop through costs, conditions, `continue`, and `break`.
 - **Error lessons** that return an error from a helper, check it before using the result, format a clear message, define a custom type that satisfies `error`, create simple errors with the `errors` package, and validate input with them.
 - **Daily challenges** that combine a looping pattern with a small rule set, such as accumulating inventory changes until a shutdown marker.
+- **Array and slice lessons** that build fixed-size arrays and work with slices.
 
 ## Topics
 
@@ -48,6 +50,7 @@ The examples cover four kinds of work:
 | Loops | Accumulating totals, condition-only loops, `continue` and `break`, and loop-driven counting |
 | Errors | Returning an error alongside a value, handling it before continuing, implementing the `error` interface, creating errors with `errors.New`, and validating input |
 | Daily challenges | Applying loop control (`continue` and `break`) to a small, realistic data problem |
+| Arrays and slices | Fixed-size arrays, cumulative costs, and slice operations |
 
 ## Requirements
 
@@ -86,6 +89,7 @@ go test ./interfaces/...
 go test ./errors/...
 go test ./loop/...
 go test ./daily_challenges/...
+go test ./slices/...
 ```
 
 Run one package with verbose output:
@@ -113,6 +117,7 @@ go test -v ./interfaces/04_type_switches
 15. `loop/05_prime_numbers` — print primes with `continue` and `break` in nested loops.
 16. `loop/06_count_connections` — sum loop iterations to count connections in a network.
 17. `daily_challenges/01_inventory_shutdown` — total inventory changes while skipping zero entries and stopping at a shutdown marker.
+18. `slices/01_arrays` — build fixed-size arrays of messages and cumulative costs.
 
 Work through a folder, run its tests, then move to the next number. Later lessons assume the earlier ones.
 
@@ -128,4 +133,12 @@ Run its tests with:
 
 ```bash
 go test -v ./daily_challenges/01_inventory_shutdown
+```
+
+## Arrays and slices
+
+`slices/01_arrays` practices fixed-size arrays. Build an array of reminder messages and an array of cumulative message costs, then compare both in the tests.
+
+```bash
+go test -v ./slices/01_arrays
 ```
