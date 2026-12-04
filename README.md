@@ -20,6 +20,7 @@
 - [Run an example](#run-an-example)
 - [Tests](#tests)
 - [Suggested order](#suggested-order)
+- [Daily challenge](#daily-challenge)
 
 ## What this is
 
@@ -32,6 +33,7 @@ The examples cover four kinds of work:
 - **Interface lessons** that pass behavior through an interface, then recover the concrete type.
 - **Loop lessons** that walk a `for` loop through costs, conditions, `continue`, and `break`.
 - **Error lessons** that return an error from a helper, check it before using the result, format a clear message, define a custom type that satisfies `error`, create simple errors with the `errors` package, and validate input with them.
+- **Daily challenges** that combine a looping pattern with a small rule set, such as accumulating inventory changes until a shutdown marker.
 
 ## Topics
 
@@ -45,6 +47,7 @@ The examples cover four kinds of work:
 | Type checks | Type assertions and type switches when the concrete type matters |
 | Loops | Accumulating totals, condition-only loops, `continue` and `break`, and loop-driven counting |
 | Errors | Returning an error alongside a value, handling it before continuing, implementing the `error` interface, creating errors with `errors.New`, and validating input |
+| Daily challenges | Applying loop control (`continue` and `break`) to a small, realistic data problem |
 
 ## Requirements
 
@@ -82,6 +85,7 @@ go test ./struct/...
 go test ./interfaces/...
 go test ./errors/...
 go test ./loop/...
+go test ./daily_challanges/...
 ```
 
 Run one package with verbose output:
@@ -108,5 +112,20 @@ go test -v ./interfaces/04_type_switches
 14. `loop/04_fizzbuzz` — replace multiples of three and five with `fizz`, `buzz`, and `fizzbuzz`.
 15. `loop/05_prime_numbers` — print primes with `continue` and `break` in nested loops.
 16. `loop/06_count_connections` — sum loop iterations to count connections in a network.
+17. `daily_challanges` — total inventory changes while skipping zero entries and stopping at a shutdown marker.
 
 Work through a folder, run its tests, then move to the next number. Later lessons assume the earlier ones.
+
+## Daily challenge
+
+`daily_challanges` is a small practice problem about choosing the right loop control for each rule:
+
+- Skip an inventory change when its amount is `0` with `continue`.
+- Stop processing as soon as a change is marked `Shutdown`.
+- Otherwise, add the amount to the running total.
+
+Run its tests with:
+
+```bash
+go test -v ./daily_challanges
+```
