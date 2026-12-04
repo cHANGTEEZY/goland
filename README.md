@@ -118,6 +118,7 @@ go test -v ./interfaces/04_type_switches
 16. `loop/06_count_connections` — sum loop iterations to count connections in a network.
 17. `daily_challenges/01_inventory_shutdown` — total inventory changes while skipping zero entries and stopping at a shutdown marker.
 18. `slices/01_arrays` — build fixed-size arrays of messages and cumulative costs.
+19. `slices/02_slices` — return a plan-appropriate slice of messages and reject unsupported plans.
 
 Work through a folder, run its tests, then move to the next number. Later lessons assume the earlier ones.
 
@@ -137,8 +138,11 @@ go test -v ./daily_challenges/01_inventory_shutdown
 
 ## Arrays and slices
 
-`slices/01_arrays` practices fixed-size arrays. Build an array of reminder messages and an array of cumulative message costs, then compare both in the tests.
+- `slices/01_arrays` practices fixed-size arrays: build an array of reminder messages and an array of cumulative message costs.
+- `slices/02_slices` uses slicing to return the right number of messages for a plan and an `errors.New` error for an unsupported plan.
+
+Run both with:
 
 ```bash
-go test -v ./slices/01_arrays
+go test -v ./slices/...
 ```
