@@ -141,6 +141,7 @@ go test -v ./daily_challenges/01_inventory_shutdown
 - `slices/01_arrays` practices fixed-size arrays: build an array of reminder messages and an array of cumulative message costs.
 - `slices/02_slices` uses slicing to return the right number of messages for a plan and an `errors.New` error for an unsupported plan.
 - `slices/03_make` uses `make` to build a slice of message costs.
+- `slices/03_variadic` practices variadic functions with a `sum` helper that adds a variable number of integers.
 
 Run them with:
 
