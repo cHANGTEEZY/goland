@@ -119,6 +119,7 @@ go test -v ./interfaces/04_type_switches
 17. `daily_challenges/01_inventory_shutdown` — total inventory changes while skipping zero entries and stopping at a shutdown marker.
 18. `slices/01_arrays` — build fixed-size arrays of messages and cumulative costs.
 19. `slices/02_slices` — return a plan-appropriate slice of messages and reject unsupported plans.
+20. `slices/03_make` — allocate a cost slice with `make` and fill it from the message lengths.
 
 Work through a folder, run its tests, then move to the next number. Later lessons assume the earlier ones.
 
@@ -140,8 +141,9 @@ go test -v ./daily_challenges/01_inventory_shutdown
 
 - `slices/01_arrays` practices fixed-size arrays: build an array of reminder messages and an array of cumulative message costs.
 - `slices/02_slices` uses slicing to return the right number of messages for a plan and an `errors.New` error for an unsupported plan.
+- `slices/03_make` uses `make` to allocate a cost slice with the right length, then fills it from the message lengths.
 
-Run both with:
+Run them all with:
 
 ```bash
 go test -v ./slices/...
