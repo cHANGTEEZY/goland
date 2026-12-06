@@ -144,6 +144,7 @@ go test -v ./daily_challenges/01_inventory_shutdown
 - `slices/03_variadic` practices variadic functions with a `sum` helper that adds a variable number of integers.
 - `slices/04_append` appends the costs that match a given day to a growing slice.
 - `slices/05_range` uses `range` to find the index of the first bad word in a message.
+- `slices/06_slice_of_slices` builds a matrix as a slice of slices, filling each cell with `i * j`.
 
 Run them with:
 
