@@ -146,6 +146,7 @@ go test -v ./daily_challenges/01_inventory_shutdown
 - `slices/05_range` uses `range` to find the index of the first bad word in a message.
 - `slices/06_slice_of_slices` builds a matrix as a slice of slices, filling each cell with `i * j`.
 - `slices/07_message_filter` filters a mixed message slice by type using an interface.
+- `slices/08_password_strength` validates a password's length, uppercase letter, digit, and disallowed special characters.
 
 Run them with:
 
