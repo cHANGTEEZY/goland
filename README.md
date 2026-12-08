@@ -22,6 +22,7 @@
 - [Suggested order](#suggested-order)
 - [Daily challenges](#daily-challenges)
 - [Arrays and slices](#arrays-and-slices)
+- [Maps](#maps)
 
 ## What this is
 
@@ -51,6 +52,7 @@ The examples cover several kinds of work:
 | Errors | Returning an error alongside a value, handling it before continuing, implementing the `error` interface, creating errors with `errors.New`, and validating input |
 | Daily challenges | Applying loop control (`continue` and `break`) to a small, realistic data problem |
 | Arrays and slices | Fixed-size arrays, cumulative costs, and slice operations |
+| Maps | Building a map from parallel slices and returning an error when the inputs do not line up |
 
 ## Requirements
 
@@ -90,6 +92,7 @@ go test ./errors/...
 go test ./loop/...
 go test ./daily_challenges/...
 go test ./slices/...
+go test ./maps/...
 ```
 
 Run one package with verbose output:
@@ -119,6 +122,7 @@ go test -v ./interfaces/04_type_switches
 17. `daily_challenges/01_inventory_shutdown` — total inventory changes while skipping zero entries and stopping at a shutdown marker.
 18. `slices/01_arrays` — build fixed-size arrays of messages and cumulative costs.
 19. `slices/02_slices` — return a plan-appropriate slice of messages and reject unsupported plans.
+20. `maps/01_maps` — build a map of users from parallel name and phone-number slices, rejecting mismatched lengths.
 
 Work through a folder, run its tests, then move to the next number. Later lessons assume the earlier ones.
 
@@ -153,4 +157,14 @@ Run them with:
 
 ```bash
 go test -v ./slices/...
+```
+
+## Maps
+
+- `maps/01_maps` pairs each name with its phone number in a map and returns an `errors.New` error when the two inputs have different lengths.
+
+Run it with:
+
+```bash
+go test -v ./maps/...
 ```
