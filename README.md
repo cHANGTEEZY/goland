@@ -162,6 +162,7 @@ go test -v ./slices/...
 ## Maps
 
 - `maps/01_maps` pairs each name with its phone number in a map and returns an `errors.New` error when the two inputs have different lengths.
+- `maps/02_mutations` deletes a user from a map only when they are scheduled for deletion, returning an `errors.New` error when the name is missing.
 
 Run it with:
 
