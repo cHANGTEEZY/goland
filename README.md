@@ -165,6 +165,7 @@ go test -v ./slices/...
 - `maps/02_mutations` deletes a user from a map only when they are scheduled for deletion, returning an `errors.New` error when the name is missing.
 - `maps/03_count_instances` counts messages per user, incrementing only the users that already exist in the map.
 - `maps/04_nested_maps` groups names by their first rune in a nested map and counts how often each name appears.
+- `maps/05_distinct_words` counts the unique words across a slice of messages, ignoring case.
 
 Run it with:
 
