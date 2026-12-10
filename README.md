@@ -164,6 +164,7 @@ go test -v ./slices/...
 - `maps/01_maps` pairs each name with its phone number in a map and returns an `errors.New` error when the two inputs have different lengths.
 - `maps/02_mutations` deletes a user from a map only when they are scheduled for deletion, returning an `errors.New` error when the name is missing.
 - `maps/03_count_instances` counts messages per user, incrementing only the users that already exist in the map.
+- `maps/04_nested_maps` groups names by their first rune in a nested map and counts how often each name appears.
 
 Run it with:
 
