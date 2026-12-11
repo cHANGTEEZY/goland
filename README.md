@@ -23,6 +23,7 @@
 - [Daily challenges](#daily-challenges)
 - [Arrays and slices](#arrays-and-slices)
 - [Maps](#maps)
+- [Pointers](#pointers)
 
 ## What this is
 
@@ -93,6 +94,7 @@ go test ./loop/...
 go test ./daily_challenges/...
 go test ./slices/...
 go test ./maps/...
+go test ./pointers/...
 ```
 
 Run one package with verbose output:
@@ -104,7 +106,7 @@ go test -v ./interfaces/04_type_switches
 ## Suggested order
 
 1. `go-foundation` — input, errors, files, and a small loop.
-2. `pointer` — what changes when a function receives a pointer.
+2. `pointers/01_pointer` — what changes when a function receives a pointer.
 3. `struct`, then `01` through `08` — types, embedding, methods, then an interface on employees.
 4. `interfaces/01` through `04` — one interface, several implementations, then assertions and switches.
 5. `interfaces/05_formatter` and `interfaces/06_interface` — implement one method on several types and let a shared helper call it.
@@ -171,4 +173,14 @@ Run it with:
 
 ```bash
 go test -v ./maps/...
+```
+
+## Pointers
+
+- `pointers/01_pointer` renders a message by passing a `Message` value into a helper.
+
+Run it with:
+
+```bash
+go test -v ./pointers/...
 ```
