@@ -179,6 +179,7 @@ go test -v ./maps/...
 
 - `pointers/01_pointer` renders a message by passing a `Message` value into a helper.
 - `pointers/02_pointer_references` mutates a message through a pointer, replacing profanity with asterisks.
+- `pointers/03_pass_by_reference` updates shared analytics through a pointer while the message stays a value.
 
 Run it with:
 
