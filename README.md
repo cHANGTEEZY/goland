@@ -178,6 +178,7 @@ go test -v ./maps/...
 ## Pointers
 
 - `pointers/01_pointer` renders a message by passing a `Message` value into a helper.
+- `pointers/02_pointer_references` mutates a message through a pointer, replacing profanity with asterisks.
 
 Run it with:
 
