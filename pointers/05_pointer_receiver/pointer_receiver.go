@@ -1,6 +1,10 @@
 package main
 
 func (e *email) setMessage(newMessage string) {
+	if e == nil {
+		return
+	}
+
 	e.message = newMessage
 }
 
