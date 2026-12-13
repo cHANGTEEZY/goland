@@ -181,6 +181,7 @@ go test -v ./maps/...
 - `pointers/02_pointer_references` mutates a message through a pointer, replacing profanity with asterisks.
 - `pointers/03_pass_by_reference` updates shared analytics through a pointer while the message stays a value.
 - `pointers/04_nil_pointer` sanitizes a message through a pointer and returns early when the pointer is nil.
+- `pointers/05_pointer_receiver` mutates an email through a pointer receiver method.
 
 Run it with:
 
