@@ -24,6 +24,7 @@
 - [Arrays and slices](#arrays-and-slices)
 - [Maps](#maps)
 - [Pointers](#pointers)
+- [Packages](#packages)
 
 ## What this is
 
@@ -38,6 +39,7 @@ The examples cover several kinds of work:
 - **Error lessons** that return an error from a helper, check it before using the result, format a clear message, define a custom type that satisfies `error`, create simple errors with the `errors` package, and validate input with them.
 - **Daily challenges** that combine a looping pattern with a small rule set, such as accumulating inventory changes until a shutdown marker.
 - **Array and slice lessons** that build fixed-size arrays and work with slices.
+- **Package lessons** that group helpers behind a package and provide a `main` entry point.
 
 ## Topics
 
@@ -54,6 +56,7 @@ The examples cover several kinds of work:
 | Daily challenges | Applying loop control (`continue` and `break`) to a small, realistic data problem |
 | Arrays and slices | Fixed-size arrays, cumulative costs, and slice operations |
 | Maps | Building a map from parallel slices and returning an error when the inputs do not line up |
+| Packages | Grouping code into a package with a `main` entry point and running it |
 
 ## Requirements
 
@@ -189,3 +192,14 @@ Run it with:
 ```bash
 go test -v ./pointers/...
 ```
+
+## Packages
+
+- `packages/01_package` defines a small helper package and a `main` entry point that starts and stops a textio server.
+
+Run it with:
+
+```bash
+go run ./packages/01_package
+```
+
