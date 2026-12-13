@@ -195,11 +195,17 @@ go test -v ./pointers/...
 
 ## Packages
 
-- `packages/01_package` defines a small helper package and a `main` entry point that starts and stops a textio server.
+The `go_packages_course` folder groups the package lessons, including nested modules that import each other and an external dependency.
 
-Run it with:
+- `go_packages_course/packages/01_package` defines a small helper package and a `main` entry point that starts and stops a textio server.
+- `go_packages_course/hellogo` imports the local `mystrings` module with a `replace` directive and prints a reversed message.
+- `go_packages_course/datetest` imports the external `go-tinytime` package and prints a formatted time.
+
+Run them with:
 
 ```bash
-go run ./packages/01_package
+go run ./go_packages_course/packages/01_package
+cd go_packages_course/hellogo && go run .
+cd go_packages_course/datetest && go run .
 ```
 
