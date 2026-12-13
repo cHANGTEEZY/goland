@@ -182,6 +182,7 @@ go test -v ./maps/...
 - `pointers/03_pass_by_reference` updates shared analytics through a pointer while the message stays a value.
 - `pointers/04_nil_pointer` sanitizes a message through a pointer and returns early when the pointer is nil.
 - `pointers/05_pointer_receiver` mutates an email through a pointer receiver method.
+- `pointers/06_update_balance` applies deposits and withdrawals to a customer through a pointer, returning errors for bad input.
 
 Run it with:
 
