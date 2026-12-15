@@ -1,4 +1,4 @@
-// go routine is a lightweight thread managed by goruntime
+// go routine is a lightweight thread managed by go runtime
 
 // Key points
 // 	Cheap: A goroutine starts with only a few kilobytes of stack, so you can run thousands of them.
