@@ -7,7 +7,7 @@
 <h1 align="center">goland</h1>
 
 <p align="center">
-  A hands-on Go workspace for structs, methods, pointers, interfaces, arrays, slices, errors, and small command-line programs.
+  A hands-on Go workspace for structs, methods, pointers, interfaces, generics, arrays, slices, errors, and small command-line programs.
 </p>
 
 ---
@@ -24,11 +24,12 @@
 - [Arrays and slices](#arrays-and-slices)
 - [Maps](#maps)
 - [Pointers](#pointers)
+- [Generics](#generics)
 - [Packages](#packages)
 
 ## What this is
 
-Each folder is a short, self-contained exercise. Most files are `package main`, so you run or test them on their own instead of starting one application. `go-foundation` keeps several `main` functions in one folder, so run those by file name; the numbered `struct`, `interfaces`, `errors`, `loop`, and `slices` folders are separate packages, and most of them ship with `_test.go` files.
+Each folder is a short, self-contained exercise. Most files are `package main`, so you run or test them on their own instead of starting one application. `go-foundation` keeps several `main` functions in one folder, so run those by file name; the numbered `struct`, `interfaces`, `errors`, `loop`, `slices`, and `generics` folders are separate packages, and most of them ship with `_test.go` files.
 
 The examples cover several kinds of work:
 
@@ -39,6 +40,7 @@ The examples cover several kinds of work:
 - **Error lessons** that return an error from a helper, check it before using the result, format a clear message, define a custom type that satisfies `error`, create simple errors with the `errors` package, and validate input with them.
 - **Daily challenges** that combine a looping pattern with a small rule set, such as accumulating inventory changes until a shutdown marker.
 - **Array and slice lessons** that build fixed-size arrays and work with slices.
+- **Generics lessons** that write type parameters, constrain them, and build generic structs.
 - **Package lessons** that group helpers behind a package and provide a `main` entry point.
 
 ## Topics
@@ -56,6 +58,7 @@ The examples cover several kinds of work:
 | Daily challenges | Applying loop control (`continue` and `break`) to a small, realistic data problem |
 | Arrays and slices | Fixed-size arrays, cumulative costs, and slice operations |
 | Maps | Building a map from parallel slices and returning an error when the inputs do not line up |
+| Generics | Type parameters, interface constraints, parametric constraints, and generic structs |
 | Packages | Grouping code into a package with a `main` entry point and running it |
 
 ## Requirements
@@ -98,6 +101,7 @@ go test ./daily_challenges/...
 go test ./slices/...
 go test ./maps/...
 go test ./pointers/...
+go test ./generics/...
 ```
 
 Run one package with verbose output:
@@ -128,6 +132,10 @@ go test -v ./interfaces/04_type_switches
 18. `slices/01_arrays` — build fixed-size arrays of messages and cumulative costs.
 19. `slices/02_slices` — return a plan-appropriate slice of messages and reject unsupported plans.
 20. `maps/01_maps` — build a map of users from parallel name and phone-number slices, rejecting mismatched lengths.
+21. `generics/01_generics` — write a generic function with a type parameter.
+22. `generics/02_constraints` — constrain type parameters with interfaces.
+23. `generics/03_parametric_constraints` — pass a constrained type parameter to another interface.
+24. `generics/04_generic_struct` — build a generic struct and a function that returns a slice of it.
 
 Work through a folder, run its tests, then move to the next number. Later lessons assume the earlier ones.
 
@@ -191,6 +199,19 @@ Run it with:
 
 ```bash
 go test -v ./pointers/...
+```
+
+## Generics
+
+- `generics/01_generics` introduces a generic function with a type parameter.
+- `generics/02_constraints` uses interface constraints to limit which types a type parameter accepts.
+- `generics/03_parametric_constraints` defines a biller interface parameterized by a constrained customer type.
+- `generics/04_generic_struct` builds a generic `envelope` struct and a `createEnvelopes` helper that returns a slice of envelopes.
+
+Run them with:
+
+```bash
+go test -v ./generics/...
 ```
 
 ## Packages
