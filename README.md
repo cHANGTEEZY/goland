@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/Go-1.25.4-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go 1.25.4" />
+  <img src="https://img.shields.io/badge/Go-1.27.0-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go 1.27.0" />
   <img src="https://img.shields.io/badge/module-github.com%2FcHANGTEEZY%2Fgoland-181717?style=for-the-badge&logo=github&logoColor=white" alt="Module" />
   <img src="https://img.shields.io/badge/focus-language%20fundamentals-2ea44f?style=for-the-badge" alt="Language fundamentals" />
 </p>
@@ -40,7 +40,7 @@ The examples cover several kinds of work:
 - **Error lessons** that return an error from a helper, check it before using the result, format a clear message, define a custom type that satisfies `error`, create simple errors with the `errors` package, and validate input with them.
 - **Daily challenges** that combine a looping pattern with a small rule set, such as accumulating inventory changes until a shutdown marker.
 - **Array and slice lessons** that build fixed-size arrays and work with slices.
-- **Generics lessons** that write type parameters, constrain them, and build generic structs.
+- **Generics lessons** that write type parameters, constrain them, build generic structs, and define generic methods.
 - **Package lessons** that group helpers behind a package and provide a `main` entry point.
 
 ## Topics
@@ -58,12 +58,12 @@ The examples cover several kinds of work:
 | Daily challenges | Applying loop control (`continue` and `break`) to a small, realistic data problem |
 | Arrays and slices | Fixed-size arrays, cumulative costs, and slice operations |
 | Maps | Building a map from parallel slices and returning an error when the inputs do not line up |
-| Generics | Type parameters, interface constraints, parametric constraints, and generic structs |
+| Generics | Type parameters, interface constraints, parametric constraints, generic structs, and generic methods |
 | Packages | Grouping code into a package with a `main` entry point and running it |
 
 ## Requirements
 
-- [Go 1.25.4](https://go.dev/dl/) or newer. The version is pinned in `go.mod`.
+- [Go 1.27.0](https://go.dev/dl/) or newer. The version is pinned in `go.mod`.
 
 Check your toolchain:
 
@@ -136,6 +136,7 @@ go test -v ./interfaces/04_type_switches
 22. `generics/02_constraints` — constrain type parameters with interfaces.
 23. `generics/03_parametric_constraints` — pass a constrained type parameter to another interface.
 24. `generics/04_generic_struct` — build a generic struct and a function that returns a slice of it.
+25. `generics/05_generic_methods` — select typed events from an inbox with a generic method.
 
 Work through a folder, run its tests, then move to the next number. Later lessons assume the earlier ones.
 
@@ -207,6 +208,7 @@ go test -v ./pointers/...
 - `generics/02_constraints` uses interface constraints to limit which types a type parameter accepts.
 - `generics/03_parametric_constraints` defines a biller interface parameterized by a constrained customer type.
 - `generics/04_generic_struct` builds a generic `envelope` struct and a `createEnvelopes` helper that returns a slice of envelopes.
+- `generics/05_generic_methods` defines a generic `Select` method on an `inbox` that returns stored events matching the requested type.
 
 Run them with:
 
