@@ -61,7 +61,7 @@ The examples cover several kinds of work:
 | Arrays and slices | Fixed-size arrays, cumulative costs, and slice operations |
 | Maps | Building a map from parallel slices and returning an error when the inputs do not line up |
 | Generics | Type parameters, interface constraints, parametric constraints, generic structs, and generic methods |
-| Enums | Named types and constants that replace loose string values |
+| Enums | Named types, constants, and `iota` that replace loose string values |
 | Packages | Grouping code into a package with a `main` entry point and running it |
 
 ## Requirements
@@ -142,6 +142,7 @@ go test -v ./interfaces/04_type_switches
 24. `generics/04_generic_struct` — build a generic struct and a function that returns a slice of it.
 25. `generics/05_generic_methods` — select typed events from an inbox with a generic method.
 26. `enums/01_enum` — model email statuses with a named type and constants, then validate updates against them.
+27. `enums/02_iota` — assign enum values with `iota` and map them back to readable names.
 
 Work through a folder, run its tests, then move to the next number. Later lessons assume the earlier ones.
 
@@ -224,6 +225,7 @@ go test -v ./generics/...
 ## Enums
 
 - `enums/01_enum` handles an email bounce by updating the recipient's status and tracking the event, returning wrapped errors when either step fails.
+- `enums/02_iota` builds an `emailStatus` enum with `iota` and returns a readable name for each status.
 
 Run it with:
 
