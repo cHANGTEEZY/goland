@@ -7,7 +7,7 @@
 <h1 align="center">goland</h1>
 
 <p align="center">
-  A hands-on Go workspace for structs, methods, pointers, interfaces, generics, arrays, slices, errors, and small command-line programs.
+  A hands-on Go workspace for structs, methods, pointers, interfaces, generics, enums, arrays, slices, errors, and small command-line programs.
 </p>
 
 ---
@@ -25,11 +25,12 @@
 - [Maps](#maps)
 - [Pointers](#pointers)
 - [Generics](#generics)
+- [Enums](#enums)
 - [Packages](#packages)
 
 ## What this is
 
-Each folder is a short, self-contained exercise. Most files are `package main`, so you run or test them on their own instead of starting one application. `go-foundation` keeps several `main` functions in one folder, so run those by file name; the numbered `struct`, `interfaces`, `errors`, `loop`, `slices`, and `generics` folders are separate packages, and most of them ship with `_test.go` files.
+Each folder is a short, self-contained exercise. Most files are `package main`, so you run or test them on their own instead of starting one application. `go-foundation` keeps several `main` functions in one folder, so run those by file name; the numbered `struct`, `interfaces`, `errors`, `loop`, `slices`, `generics`, and `enums` folders are separate packages, and most of them ship with `_test.go` files.
 
 The examples cover several kinds of work:
 
@@ -41,6 +42,7 @@ The examples cover several kinds of work:
 - **Daily challenges** that combine a looping pattern with a small rule set, such as accumulating inventory changes until a shutdown marker.
 - **Array and slice lessons** that build fixed-size arrays and work with slices.
 - **Generics lessons** that write type parameters, constrain them, build generic structs, and define generic methods.
+- **Enum lessons** that replace loose string values with a named type and constants, then validate against them.
 - **Package lessons** that group helpers behind a package and provide a `main` entry point.
 
 ## Topics
@@ -59,6 +61,7 @@ The examples cover several kinds of work:
 | Arrays and slices | Fixed-size arrays, cumulative costs, and slice operations |
 | Maps | Building a map from parallel slices and returning an error when the inputs do not line up |
 | Generics | Type parameters, interface constraints, parametric constraints, generic structs, and generic methods |
+| Enums | Named types and constants that replace loose string values |
 | Packages | Grouping code into a package with a `main` entry point and running it |
 
 ## Requirements
@@ -102,6 +105,7 @@ go test ./slices/...
 go test ./maps/...
 go test ./pointers/...
 go test ./generics/...
+go test ./enums/...
 ```
 
 Run one package with verbose output:
@@ -137,6 +141,7 @@ go test -v ./interfaces/04_type_switches
 23. `generics/03_parametric_constraints` — pass a constrained type parameter to another interface.
 24. `generics/04_generic_struct` — build a generic struct and a function that returns a slice of it.
 25. `generics/05_generic_methods` — select typed events from an inbox with a generic method.
+26. `enums/01_enum` — model email statuses with a named type and constants, then validate updates against them.
 
 Work through a folder, run its tests, then move to the next number. Later lessons assume the earlier ones.
 
@@ -214,6 +219,16 @@ Run them with:
 
 ```bash
 go test -v ./generics/...
+```
+
+## Enums
+
+- `enums/01_enum` handles an email bounce by updating the recipient's status and tracking the event, returning wrapped errors when either step fails.
+
+Run it with:
+
+```bash
+go test -v ./enums/...
 ```
 
 ## Packages
